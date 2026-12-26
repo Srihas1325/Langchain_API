@@ -2,15 +2,25 @@
 
 A local AI-powered question-answering application using LangChain, LangServe, FastAPI, Streamlit and Ollama with the Llama 3.2 (3B) model.
 
-## Features
+## Project Overview
 
-- Local LLM inference using Llama 3.2 (3B)
-- REST API integration using FastAPI and LangServe
-- Interactive Streamlit frontend
-- Swagger UI for API testing
-- Batch processing and streaming support
-- No external API key required
+This project demonstrates how a locally running Large Language Model (LLM) can be exposed as a REST API and integrated with a web application.
 
+It uses Llama 3.2 (3B) through Ollama to generate responses to user queries. LangChain handles model interaction, while LangServe and FastAPI expose the model through REST API endpoints. A Streamlit frontend allows users to interact with the model through a simple web interface.
+
+## What Does It Do?
+
+- Accepts natural language questions from users.
+- Sends user queries to the backend through HTTP requests.
+- Processes queries using the locally running Llama 3.2 (3B) model.
+- Returns generated responses through REST APIs.
+- Displays responses through a Streamlit interface.
+- Allows developers to test and integrate API endpoints using Swagger UI.
+- Runs without external LLM API keys or paid LLM services.
+
+## Project Objective
+
+The objective is to understand how LLM applications can be developed using a modular architecture that separates the frontend, backend, API layer and language model. This allows other applications to integrate with the LLM without directly implementing the model interaction logic.
 ## Architecture
 
 ```text
